@@ -48,9 +48,7 @@ Steps performed:
 
 **Screenshot 1: Kali Linux running in VirtualBox**
 
-![Kali Linux](Screenshots/Kali%20linux.png)
-
-## Figure 1: Kali Linux Installation
+![Kali Linux](Screenshots/kali%20linux.png)
 
 ## 5. Metasploitable 2 Installation
 
@@ -121,7 +119,7 @@ The ping command was used to verify communication between Kali Linux and Metaspl
 Command:
 
 ```bash
-ping -c 4 TARGET_IP
+ping -c 4 192.168.56.101
 ```
 
 The command sends four ICMP packets to the target machine.
@@ -141,7 +139,7 @@ An Nmap service version detection scan was performed from Kali Linux against the
 Command:
 
 ```bash
-nmap -sV TARGET_IP
+nmap -sV 192.168.56.101
 ```
 
 The scan was used to identify open ports and the services running on the target machine.
@@ -163,7 +161,7 @@ Steps performed:
 
 **Screenshot 8: Wireshark ICMP packet capture**
 
-![Wireshark Capture](Screenshots/Wireshark.png)
+![Wireshark Capture](Screenshots/wireshark.png)
 
 ![Wireshark Analysis](Screenshots/9.wireshark.png)
 
