@@ -48,9 +48,9 @@ Steps performed:
 
 **Screenshot 1: Kali Linux running in VirtualBox**
 
+![Kali Linux](Screenshots/Kali%20linux.png)
+
 ## Figure 1: Kali Linux Installation
-
-
 
 ## 5. Metasploitable 2 Installation
 
@@ -70,7 +70,7 @@ Steps performed:
 
 **Screenshot 2: Metasploitable 2 running successfully**
 
-[Insert Screenshot Here]
+![Metasploitable](Screenshots/Metasploitable.png)
 
 ## 6. Virtual Network Configuration
 
@@ -87,11 +87,11 @@ The vulnerable target was not configured using Bridged networking.
 
 **Screenshot 3: Kali Linux network settings**
 
-[Insert Screenshot Here]
+![Kali Network](Screenshots/4%20kali%20linux%20network.png)
 
 **Screenshot 4: Metasploitable 2 network settings**
 
-[Insert Screenshot Here]
+![Metasploitable Network](Screenshots/Metasploitable%20network%20settings.png)
 
 ## 7. IP Address Configuration
 
@@ -105,13 +105,14 @@ ip a
 
 The Metasploitable 2 IP address was identified and used as the target address for connectivity testing and network scanning.
 
-**Kali Linux IP Address:** [Enter IP address]
+**Kali Linux IP Address:** 192.168.56.102
 
-**Metasploitable 2 IP Address:** [Enter IP address]
+**Metasploitable 2 IP Address:** 192.168.56.101
 
 **Screenshot 5: IP address information**
 
-[Insert Screenshot Here]
+![Kali IP](Screenshots/5%20kali%20ip%20ad.png)
+![Metasploitable IP](Screenshots/Metasploitable%20ip%20ad.png)
 
 ## 8. Network Connectivity Testing Using Ping
 
@@ -129,7 +130,7 @@ The command sends four ICMP packets to the target machine.
 
 **Screenshot 6: Successful ping connectivity test**
 
-[Insert Screenshot Here]
+![Ping Test](Screenshots/Ping%20test.png)
 
 ## 9. Network Scanning Using Nmap
 
@@ -144,12 +145,6 @@ nmap -sV TARGET_IP
 ```
 
 The scan was used to identify open ports and the services running on the target machine.
-
-**Scan Results:** [Add the actual ports and services displayed in your Nmap output.]
-
-**Screenshot 7: Nmap scan results**
-
-[Insert Screenshot Here]
 
 ## 10. Packet Capture and Analysis Using Wireshark
 
@@ -168,9 +163,11 @@ Steps performed:
 
 **Screenshot 8: Wireshark ICMP packet capture**
 
-[Insert Screenshot Here]
+![Wireshark Capture](Screenshots/Wireshark.png)
 
-**Packet Capture File:** [Add the saved PCAPNG filename]
+![Wireshark Analysis](Screenshots/9.wireshark.png)
+
+**Packet Capture File:** ApexPlanet_Task1_Packetcapture.pcapng
 
 ## 11. Challenges Faced
 
