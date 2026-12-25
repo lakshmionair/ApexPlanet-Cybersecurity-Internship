@@ -33,11 +33,9 @@ WHOIS lookup was performed to collect publicly available registration informatio
 
 **Observations:**
 
-[Add your actual WHOIS findings here.]
-
 **Screenshot:**
 
-![WHOIS Lookup](Screenshots/WHOIS.png)
+![WHOIS Lookup](Screenshots/task2%20whois%20example.png)
 
 ### 3.2 DNS Lookup Using nslookup
 
@@ -55,11 +53,9 @@ nslookup domain.com
 
 **Observations:**
 
-[Add your actual DNS lookup results here.]
-
 **Screenshot:**
 
-![nslookup Results](Screenshots/nslookup.png)
+![nslookup](Screenshots/task2%20nslookup.png)
 
 ### 3.3 Google Dorking
 
@@ -79,12 +75,11 @@ intitle:index.of
 
 **Observations:**
 
-[Add your actual search findings here.]
+![Google Dorking](Screenshots/google%20dorking.png)
 
 **Screenshot:**
 
-![Google Dorking](Screenshots/Google_Dorking.png)
-
+![Google Dorking 2](Screenshots/google%20dorking%202.png)
 ### 3.4 Shodan
 
 Shodan is a search engine that identifies internet-connected devices and publicly exposed services.
@@ -95,11 +90,9 @@ Shodan is a search engine that identifies internet-connected devices and publicl
 
 **Observations:**
 
-[Add your actual Shodan findings here.]
-
 **Screenshot:**
 
-![Shodan Results](Screenshots/Shodan.png)
+![Shodan Reconnaissance](Screenshots/shodan%20reconnaissance.png)
 
 ## 4. Active Reconnaissance
 
@@ -121,12 +114,9 @@ nmap -sn 192.168.56.0/24
 
 **Observations:**
 
-[Add your actual Ping Sweep results here.]
-
 **Screenshot:**
 
-![Ping Sweep](Screenshots/Ping_Sweep.png)
-
+![Ping Sweep](Screenshots/task2%20ping%20sweep.png)
 ### 4.2 Banner Grabbing
 
 Banner Grabbing is a technique used to collect information about services running on open ports. It can reveal service names, software versions and other server details.
@@ -143,11 +133,9 @@ nc -nv 192.168.56.101 21
 
 **Observations:**
 
-[Add your actual Banner Grabbing results here.]
-
 **Screenshot:**
 
-![Banner Grabbing](Screenshots/Banner_Grabbing.png)
+![Banner Grabbing](Screenshots/tadk2%20banner%20grabbing.png)
 
 ## 5. Results and Findings
 
